@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# vitepress build output & cache
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# os / editor cruft
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# full-res source images (re-fetch / re-encode source — not served)
+image-originals/

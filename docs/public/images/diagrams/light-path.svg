@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-label="Đường đi của ánh sáng trong máy ảnh: chủ thể, ống kính, khẩu độ, màn trập, cảm biến">
+  <rect x="2" y="2" width="756" height="356" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="380" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">Ánh sáng đi qua máy ảnh thế nào</text>
+
+  <!-- subject -->
+  <text x="70" y="150" text-anchor="middle" font-size="40">🌳</text>
+  <text x="70" y="195" text-anchor="middle" font-size="13" fill="#475569">Chủ thể</text>
+
+  <!-- light rays -->
+  <g stroke="#e0883b" stroke-width="2">
+    <line x1="95" y1="135" x2="300" y2="120"/>
+    <line x1="95" y1="150" x2="300" y2="180"/>
+    <line x1="95" y1="165" x2="300" y2="240"/>
+  </g>
+
+  <!-- lens -->
+  <ellipse cx="320" cy="180" rx="22" ry="80" fill="#bcdcff" stroke="#3c6e9e" stroke-width="2"/>
+  <text x="320" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#3c6e9e">Ống kính</text>
+  <text x="320" y="308" text-anchor="middle" font-size="11" fill="#64748b">hội tụ ánh sáng</text>
+
+  <!-- converging rays after lens -->
+  <g stroke="#e0883b" stroke-width="2">
+    <line x1="342" y1="120" x2="470" y2="180"/>
+    <line x1="342" y1="180" x2="470" y2="180"/>
+    <line x1="342" y1="240" x2="470" y2="180"/>
+  </g>
+
+  <!-- aperture -->
+  <g>
+    <circle cx="400" cy="180" r="26" fill="none" stroke="#b45309" stroke-width="3"/>
+    <circle cx="400" cy="180" r="11" fill="#f8fafc" stroke="#b45309" stroke-width="2"/>
+  </g>
+  <text x="400" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Khẩu độ</text>
+  <text x="400" y="98" text-anchor="middle" font-size="11" fill="#64748b">lượng sáng</text>
+  <line x1="400" y1="104" x2="400" y2="150" stroke="#b45309" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <!-- shutter -->
+  <rect x="455" y="100" width="14" height="160" rx="3" fill="#4a9d6a"/>
+  <text x="500" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#2f7a4f">Màn trập</text>
+  <text x="500" y="98" text-anchor="middle" font-size="11" fill="#64748b">thời gian sáng</text>
+  <line x1="490" y1="104" x2="465" y2="150" stroke="#2f7a4f" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <!-- sensor -->
+  <rect x="540" y="110" width="20" height="140" rx="4" fill="#9b5de5"/>
+  <text x="620" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#7b3fc4">Cảm biến</text>
+  <text x="620" y="193" text-anchor="middle" font-size="11" fill="#64748b">ghi lại ánh sáng</text>
+
+  <!-- processor -> file -->
+  <text x="690" y="178" text-anchor="middle" font-size="34">🖼️</text>
+  <text x="690" y="215" text-anchor="middle" font-size="11" fill="#475569">Tệp ảnh</text>
+  <line x1="565" y1="180" x2="668" y2="180" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <text x="380" y="340" text-anchor="middle" font-size="12" fill="#94a3b8">Mọi máy ảnh — kể cả điện thoại — đều theo cùng đường đi này</text>
+</svg>

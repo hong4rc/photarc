@@ -1,0 +1,586 @@
+[
+  {
+    "img": "/images/photos/genres/portrait.jpg",
+    "title": "Chân dung ánh sáng cửa sổ",
+    "tags": [
+      "Chân dung",
+      "Xóa phông",
+      "Ánh sáng"
+    ],
+    "why": "Khẩu mở rộng cho hậu cảnh tan mờ, ánh sáng cửa sổ mềm tạo khối cho gương mặt.",
+    "author": "Lies Thru a Lens",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_Light_Portrait_of_Rosie_(20710648621).jpg",
+    "page": "/genres/portrait",
+    "settings": "f/3.5 · 1/400s · ISO 100 · 85mm"
+  },
+  {
+    "img": "/images/photos/genres/wildlife.jpg",
+    "title": "Chim — động vật hoang dã",
+    "tags": [
+      "Hoang dã",
+      "Tele"
+    ],
+    "why": "Ống tele dài kéo chủ thể nhút nhát lại gần và nén hậu cảnh thành mảng mờ.",
+    "author": "Dibyendu Ash",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashy_Bulbul_from_bird_photography_tour_to_Eaglenest_wildlife_sanctuary.jpg",
+    "page": "/genres/wildlife",
+    "settings": "f/5.6 · 1/500s · ISO 400 · 400mm"
+  },
+  {
+    "img": "/images/photos/genres/architecture.jpg",
+    "title": "Kiến trúc giờ xanh",
+    "tags": [
+      "Kiến trúc",
+      "Ánh sáng"
+    ],
+    "why": "Giờ xanh cân bằng ánh đèn toà nhà với trời, đường nét giữ thẳng đứng.",
+    "author": "Basile Morin",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_facade_of_Residence_Bassac_at_blue_hour,_town_of_Champasak,_Laos.jpg",
+    "page": "/genres/architecture",
+    "settings": "f/8 · 8s · ISO 50 · 14mm"
+  },
+  {
+    "img": "/images/photos/genres/still-life.jpg",
+    "title": "Tĩnh vật ánh sáng kiểm soát",
+    "tags": [
+      "Tĩnh vật",
+      "Ánh sáng"
+    ],
+    "why": "Ánh sáng dịu một hướng và nền sạch làm nổi hình khối, kết cấu của vật.",
+    "author": "Robertgombos",
+    "source": "https://commons.wikimedia.org/wiki/File:Still_Life_Photography.jpg",
+    "page": "/genres/product-and-still-life",
+    "settings": "f/3.5 · 1/2s · ISO 200 · 85mm"
+  },
+  {
+    "img": "/images/photos/genres/travel.jpg",
+    "title": "Du lịch — kể chuyện địa điểm",
+    "tags": [
+      "Du lịch",
+      "Phong cảnh"
+    ],
+    "why": "Một biểu tượng dễ nhận (núi Phú Sĩ) đặt trong khung gọn gàng, ánh sáng đẹp.",
+    "author": "Giuseppe Milo",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_Fujiyoshida_Japan_Travel_Photography_(243668553).jpeg",
+    "page": "/genres/travel",
+    "settings": "f/3.6 · 1/30s · ISO 640 · 14mm"
+  },
+  {
+    "img": "/images/photos/composition/composition-hero.jpg",
+    "title": "Bình minh trên hồ — bố cục lớp lang",
+    "tags": [
+      "Bố cục",
+      "Phong cảnh"
+    ],
+    "why": "Tiền cảnh, trung cảnh, hậu cảnh xếp lớp tạo chiều sâu; ánh bình minh ấm.",
+    "author": "Charles Knowles",
+    "source": "https://commons.wikimedia.org/wiki/File:Chuck_Knowles_-_Dramatic_sunrise_over_Little_Redfish_Lake_Idaho_-_Flickr_-_Knowles_Gallery.jpg",
+    "page": "/composition/",
+    "settings": "f/11 · 1/15s · ISO 64 · 29mm"
+  },
+  {
+    "img": "/images/photos/composition/advanced.jpg",
+    "title": "Đường dẫn — Route 66",
+    "tags": [
+      "Bố cục"
+    ],
+    "why": "Con đường làm đường dẫn kéo mắt người xem thẳng vào chiều sâu khung hình.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:Amboy_(California,_USA),_Hist._Route_66_--_2012_--_1.jpg",
+    "page": "/composition/advanced-composition",
+    "settings": "f/10 · 1/250s · ISO 100 · 18mm"
+  },
+  {
+    "img": "/images/photos/composition/light.jpg",
+    "title": "Giờ vàng ngược sáng",
+    "tags": [
+      "Ánh sáng",
+      "Phong cảnh"
+    ],
+    "why": "Ánh sáng thấp, ấm lúc giờ vàng tạo viền và chiều sâu cho cánh đồng.",
+    "author": "Basile Morin",
+    "source": "https://commons.wikimedia.org/wiki/File:Flooded_dirt_road_in_green_paddy_fields_at_golden_hour_in_Si_Phan_Don_Laos.jpg",
+    "page": "/composition/understanding-light",
+    "settings": "f/10 · 1/60s · ISO 50 · 24mm"
+  },
+  {
+    "img": "/images/photos/composition/bw.jpg",
+    "title": "Tư duy đen trắng",
+    "tags": [
+      "Đen trắng"
+    ],
+    "why": "Bỏ màu để dồn sự chú ý vào tông độ, hình khối và kết cấu.",
+    "author": "Vyacheslav Argenberg",
+    "source": "https://commons.wikimedia.org/wiki/File:Olkhon,_Trees_on_the_beach,_Black_and_white_monochrome_photography,_Lake_Baikal,_Russia.jpg",
+    "page": "/composition/black-and-white",
+    "settings": "f/7.1 · 1/1250s · ISO 100 · 17mm"
+  },
+  {
+    "img": "/images/photos/foundations/light-quality.jpg",
+    "title": "Ánh sáng một hướng tạo khối",
+    "tags": [
+      "Ánh sáng",
+      "Chân dung"
+    ],
+    "why": "Nguồn sáng hẹp chiếu nghiêng (kiểu Rembrandt) cho bóng đổ rõ, lộ hình khối.",
+    "author": "Jacopo188",
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Lighting.JPG",
+    "page": "/foundations/light",
+    "settings": "f/5.6 · 1/160s · ISO 100 · 200mm"
+  },
+  {
+    "img": "/images/showcase/deep-dof-landscape.webp",
+    "title": "Nét sâu — thung lũng Yosemite",
+    "tags": [
+      "Phong cảnh",
+      "Độ sâu trường ảnh"
+    ],
+    "why": "Khép khẩu cho độ sâu trường ảnh lớn: từ tiền cảnh tới núi xa đều sắc nét.",
+    "author": "Nitesh Aggerwal",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite_Valley_from_Tunnel_View.jpg",
+    "settings": "f/6.3 · 1/1000s · ISO 200 · 18mm"
+  },
+  {
+    "img": "/images/showcase/long-exposure-waterfall.webp",
+    "title": "Nước mượt — phơi sáng lâu",
+    "tags": [
+      "Phơi sáng lâu",
+      "Tốc độ màn trập"
+    ],
+    "why": "Tốc độ màn trập 15 giây biến dòng nước thành dải lụa mềm.",
+    "author": "Carlos Eduardo Joos",
+    "source": "https://commons.wikimedia.org/wiki/File:Forest_Waterfall_and_Reflections_%5Eexplore_-_Flickr_-_Carlos_Eduardo_Joos.jpg",
+    "settings": "f/13 · 15s · ISO 64 · 19mm"
+  },
+  {
+    "img": "/images/showcase/frozen-motion-water-drop.webp",
+    "title": "Đóng băng chuyển động — giọt nước",
+    "tags": [
+      "Đóng băng",
+      "Tốc độ màn trập"
+    ],
+    "why": "Tốc độ nhanh bắt trọn hình dạng giọt nước bắn tung trong không khí.",
+    "author": "Nikk",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_drop_impact.jpg",
+    "settings": "f/22 · 1/200s · ISO 100 · 100mm"
+  },
+  {
+    "img": "/images/photos/foundations/foundations-hero.jpg",
+    "title": "Giờ vàng — đồng cỏ Bekol",
+    "tags": [
+      "Ánh sáng",
+      "Giờ vàng",
+      "Phong cảnh"
+    ],
+    "why": "Nắng vàng thấp lúc giờ vàng tạo bóng dài và sắc ấm đặc trưng.",
+    "author": "Candra Firmansyah",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_hour_at_bekol_savannah.jpg",
+    "settings": "f/7.1 · 1/250s · ISO 160 · 11mm",
+    "page": "/foundations/"
+  },
+  {
+    "img": "/images/showcase/leading-lines-road.webp",
+    "title": "Đường dẫn — con đường hút mắt",
+    "tags": [
+      "Bố cục",
+      "Đường dẫn"
+    ],
+    "why": "Con đường hội tụ về chân trời kéo mắt người xem vào chiều sâu khung hình.",
+    "author": "Martin Brigden",
+    "source": "https://commons.wikimedia.org/wiki/File:Leading_lines_(16-52)_EXPLORE_-_Flickr_-_Mr_B%27s_Photography.jpg",
+    "settings": "f/2 · 1/629s · ISO 50 · 4mm"
+  },
+  {
+    "img": "/images/showcase/symmetry-reflection-mosque.webp",
+    "title": "Đối xứng & phản chiếu",
+    "tags": [
+      "Bố cục",
+      "Đối xứng"
+    ],
+    "why": "Thánh đường phản chiếu trên mặt nước tạo bố cục đối xứng qua trục ngang.",
+    "author": "Sam Garza",
+    "source": "https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg",
+    "settings": "f/4 · 1/10s · ISO 250 · 24mm"
+  },
+  {
+    "img": "/images/showcase/environmental-portrait.webp",
+    "title": "Chân dung môi trường",
+    "tags": [
+      "Chân dung"
+    ],
+    "why": "Đặt chủ thể trong bối cảnh nghề nghiệp — chân dung kể được câu chuyện.",
+    "author": "Michael Kowalczyk",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Photographer_Louis_Mendes_in_2017.jpg",
+    "settings": "f/5 · 1/200s · ISO 200 · 18mm"
+  },
+  {
+    "img": "/images/showcase/street-candid-portrait.webp",
+    "title": "Chân dung đường phố tự nhiên",
+    "tags": [
+      "Chân dung",
+      "Đường phố"
+    ],
+    "why": "Khoảnh khắc đời thường không dàn dựng — đúng tinh thần ảnh đường phố.",
+    "author": "Pedro Ribeiro Simões",
+    "source": "https://commons.wikimedia.org/wiki/File:Street_candid_portrait_(16881055736).jpg",
+    "settings": "f/7.1 · 1/125s · ISO 250 · 55mm"
+  },
+  {
+    "img": "/images/showcase/macro-drop-flower.webp",
+    "title": "Macro — giọt nước trên cánh hoa",
+    "tags": [
+      "Macro",
+      "Xóa phông"
+    ],
+    "why": "Khoảng cách cực gần cho độ sâu trường ảnh mỏng và chi tiết siêu nhỏ.",
+    "author": "Barancanbag",
+    "source": "https://commons.wikimedia.org/wiki/File:Drop_in_the_Flower.jpg",
+    "settings": "f/3.1 · 1/200s · ISO 100 · 4mm"
+  },
+  {
+    "img": "/images/showcase/bird-in-flight.webp",
+    "title": "Chim đang bay",
+    "tags": [
+      "Hoang dã",
+      "Đóng băng",
+      "Tele"
+    ],
+    "why": "Tốc độ rất cao đóng băng đôi cánh đang xòe giữa không trung.",
+    "author": "Charles J. Sharp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fork-tailed_flycatcher_(Tyrannus_savana_monachus)_in_flight_Cayo.jpg",
+    "settings": "f/9 · 1/2000s · ISO 400 · 500mm"
+  },
+  {
+    "img": "/images/showcase/milky-way.webp",
+    "title": "Dải Ngân hà phản chiếu",
+    "tags": [
+      "Đêm/Thiên văn",
+      "Phơi sáng lâu"
+    ],
+    "why": "Phơi sáng dài vớt được vòm sao, phản chiếu đối xứng trên mặt hồ.",
+    "author": "Giles Laurent",
+    "source": "https://commons.wikimedia.org/wiki/File:036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg",
+    "settings": "f/1.4 · 8s · ISO 6400 · 24mm"
+  },
+  {
+    "img": "/images/showcase/light-trails.webp",
+    "title": "Vệt đèn xe ban đêm",
+    "tags": [
+      "Phơi sáng lâu",
+      "Đường phố"
+    ],
+    "why": "Phơi sáng dài biến luồng xe thành vệt sáng chảy mềm qua phố đêm.",
+    "author": "Jan Philipp Kohrs",
+    "source": "https://commons.wikimedia.org/wiki/File:Long_exposure_of_Hong_Kong_street_(125873797).jpg",
+    "settings": "f/20 · 6s · ISO 100 · 130mm"
+  },
+  {
+    "img": "/images/showcase/bw-street.webp",
+    "title": "Đường phố đen trắng — Reykjavik",
+    "tags": [
+      "Đen trắng",
+      "Đường phố"
+    ],
+    "why": "Bỏ màu để nhấn kết cấu, ánh sáng và bóng đổ trên kiến trúc.",
+    "author": "Giuseppe Milo",
+    "source": "https://commons.wikimedia.org/wiki/File:Reykjavik_-_Iceland_-_Black_and_white_street_photography_(23714618003).jpg",
+    "settings": "f/1.8 · 1/125s · ISO 3200 · 55mm"
+  },
+  {
+    "img": "/images/showcase/minimalist.webp",
+    "title": "Tối giản — hòn đá trên cát gợn sóng",
+    "tags": [
+      "Tối giản",
+      "Bố cục"
+    ],
+    "why": "Một hòn đá sẫm màu lọt giữa khoảng cát gợn sóng mênh mông — khoảng trống làm chủ thể nhỏ nổi bật.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:Morro_Jable_(Fuerteventura,_Spain),_Strand_--_2025_--_2487.jpg",
+    "settings": "f/8 · 1/500s · ISO 125 · 18mm"
+  },
+  {
+    "img": "/images/showcase/macro-2.webp",
+    "title": "Ong mật hút mật hoa",
+    "tags": [
+      "Macro"
+    ],
+    "why": "Ong mật đậu trên chùm hoa, lông và cánh hiện rõ từng chi tiết, hậu cảnh tan thành bokeh — macro côn trùng điển hình.",
+    "author": "U3189981",
+    "source": "https://commons.wikimedia.org/wiki/File:Macro_Photography_Bee.jpg",
+    "settings": "f/2.8 · 1/2500s · ISO 100 · 100mm"
+  },
+  {
+    "img": "/images/showcase/macro-3.webp",
+    "title": "Hoa đọng sương ban đêm",
+    "tags": [
+      "Macro"
+    ],
+    "why": "Bông hoa phủ đầy giọt sương li ti trên nền đen, ánh sáng làm long lanh từng hạt nước — macro cận cảnh.",
+    "author": "A S M Jobaer",
+    "source": "https://commons.wikimedia.org/wiki/File:Macro_Photography_of_Dew-Covered_Flowers_at_Night_02.jpg",
+    "settings": "f/4 · 1/60s · ISO 1600 · 50mm"
+  },
+  {
+    "img": "/images/showcase/stilllife-2.webp",
+    "title": "Dâu tây trong bát pha lê",
+    "tags": [
+      "Tĩnh vật"
+    ],
+    "why": "Dâu tây trong bát pha lê, ánh sáng bên hông tạo bóng mềm — bố cục tĩnh vật thực phẩm cổ điển.",
+    "author": "W.carter",
+    "source": "https://commons.wikimedia.org/wiki/File:Still_life_with_strawberries_in_a_crystal_bowl.jpg",
+    "settings": "f/4.5 · 1/80s · ISO 80 · 16mm"
+  },
+  {
+    "img": "/images/showcase/stilllife-3.webp",
+    "title": "Ba quả chanh trên mặt phản chiếu",
+    "tags": [
+      "Tĩnh vật"
+    ],
+    "why": "Ba quả chanh trên mặt phản chiếu, ánh sáng một hướng làm nổi kết cấu vỏ — tĩnh vật studio gọn gàng.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:Zitronen_--_2025_--_7284.jpg",
+    "settings": "f/16 · 5s · ISO 100 · 105mm"
+  },
+  {
+    "img": "/images/showcase/dof-2.webp",
+    "title": "Đồn điền ô liu nét sâu",
+    "tags": [
+      "Độ sâu trường ảnh",
+      "Phong cảnh"
+    ],
+    "why": "Hàng ô liu thẳng tắp nét sắc từ gần tới tận chân trời — ví dụ độ sâu trường ảnh lớn trong phong cảnh.",
+    "author": "Ylliab Photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Andalousie_(52497000979).jpg",
+    "settings": "f/13 · 1/40s · ISO 100 · 50mm"
+  },
+  {
+    "img": "/images/showcase/dof-3.webp",
+    "title": "Tu viện Sénanque giữa thung lũng",
+    "tags": [
+      "Độ sâu trường ảnh",
+      "Phong cảnh"
+    ],
+    "why": "Tu viện giữa thung lũng, tiền cảnh và hậu cảnh đều rõ — trường ảnh sâu với ống tele khép khẩu.",
+    "author": "Ylliab Photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Abbaye_de_S%C3%A9nanque_(19116925398).jpg",
+    "settings": "f/8 · 1/160s · ISO 100 · 200mm"
+  },
+  {
+    "img": "/images/showcase/leadinglines-2.webp",
+    "title": "Đường ray buổi sáng sương mù",
+    "tags": [
+      "Đường dẫn",
+      "Bố cục"
+    ],
+    "why": "Hai thanh ray hội tụ vào làn sương, nắng sớm xuyên tán cây — đường dẫn kéo mắt vào chiều sâu.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Eisenbahnlinie_Dortmund-Enschede_--_2015_--_9918.jpg",
+    "settings": "f/10 · 1/200s · ISO 100 · 85mm"
+  },
+  {
+    "img": "/images/showcase/leadinglines-3.webp",
+    "title": "Vệt sáng xa lộ đêm",
+    "tags": [
+      "Đường dẫn",
+      "Bố cục",
+      "Phơi sáng lâu"
+    ],
+    "why": "Phơi sáng lâu tạo hai dải đèn xe hội tụ về điểm tụ xa — đường dẫn chéo trong ảnh đêm.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Autobahn_43_(Leuster_Weg)_--_2016_--_0278.jpg",
+    "settings": "f/16 · 69s · ISO 100 · 15mm"
+  },
+  {
+    "img": "/images/showcase/symmetry-2.webp",
+    "title": "Đối xứng mặt tiền kính Singapore",
+    "tags": [
+      "Đối xứng",
+      "Bố cục",
+      "Kiến trúc"
+    ],
+    "why": "Mặt tiền kính đặt chính giữa, hai bên cân nhau — đối xứng dọc rõ nét lúc giờ xanh.",
+    "author": "Basile Morin",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_facade_of_an_illuminated_shopping_mall_at_blue_hour_with_vertical_symmetry_impression,_Orchard_Road,_Singapore.jpg",
+    "settings": "f/8 · 1/1s · ISO 100 · 11mm"
+  },
+  {
+    "img": "/images/showcase/symmetry-3.webp",
+    "title": "Cầu đá cổ phản chiếu trên hồ",
+    "tags": [
+      "Đối xứng",
+      "Bố cục"
+    ],
+    "why": "Cầu đá và bóng phản chiếu khép thành vòng tròn trên mặt hồ — đối xứng phản chiếu hoàn hảo.",
+    "author": "Basile Morin",
+    "source": "https://commons.wikimedia.org/wiki/File:Banya_yeonji_pond_water_reflection_of_bridge_and_trees_under_blue_sky_at_Bulguksa_Gyeongju_South_Korea.jpg",
+    "settings": "f/11 · 1/40s · ISO 100 · 11mm"
+  },
+  {
+    "img": "/images/showcase/minimalist-2.webp",
+    "title": "Rừng cây mờ sương (ICM)",
+    "tags": [
+      "Tối giản",
+      "Bố cục"
+    ],
+    "why": "Kỹ thuật lia máy biến rừng cây thành dải dọc mờ trên nền trống — tối giản trừu tượng.",
+    "author": "Jean-François Thibault",
+    "source": "https://commons.wikimedia.org/wiki/File:Abstract_trees_(52099475463).jpg",
+    "settings": "f/7.1 · 1/3s · ISO 160 · 26mm"
+  },
+  {
+    "img": "/images/showcase/minimalist-3.webp",
+    "title": "Mặt trời lặn trên biển Baltic",
+    "tags": [
+      "Tối giản",
+      "Bố cục"
+    ],
+    "why": "Chỉ mặt trời và mặt biển với vệt sáng dọc — bố cục hai mảng, khoảng trống chiếm phần lớn khung.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%BChlungsborn,_Blick_auf_die_Ostsee_--_2024_--_1982.jpg",
+    "settings": "f/7.1 · 1/1000s · ISO 125 · 37mm"
+  },
+  {
+    "img": "/images/showcase/architecture-2.webp",
+    "title": "Mặt tiền LED Rohm, Kyoto về đêm",
+    "tags": [
+      "Kiến trúc"
+    ],
+    "why": "Lưới ô cửa LED đều tăm tắp phủ kín khung — hình học kiến trúc đô thị về đêm.",
+    "author": "Basile Morin",
+    "source": "https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg",
+    "settings": "f/8 · 1/2s · ISO 50 · 24mm"
+  },
+  {
+    "img": "/images/showcase/architecture-3.webp",
+    "title": "Gian giữa nhà thờ Wells",
+    "tags": [
+      "Kiến trúc",
+      "Đối xứng"
+    ],
+    "why": "Gian giữa nhà thờ Gothic, các vòm hội tụ về bàn thờ — đường dẫn và đối xứng trong nội thất.",
+    "author": "Michael D Beckwith",
+    "source": "https://commons.wikimedia.org/wiki/File:Wells_Cathedral_Nave_Photograph.jpg",
+    "settings": "f/11 · 1/2s · ISO 100 · 17mm"
+  },
+  {
+    "img": "/images/showcase/travel-2.webp",
+    "title": "Cổng Zōjō-ji & Tokyo Tower về đêm",
+    "tags": [
+      "Du lịch",
+      "Phơi sáng lâu"
+    ],
+    "why": "Cổng đỏ chùa Zōjō-ji trước Tokyo Tower sáng rực, phơi lâu tạo vệt đèn xe — đối lập cổ và hiện đại của Tokyo.",
+    "author": "Giuseppe Milo",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumano_Shrine_Tokyo_Japan_Travel_Photography_(241526299).jpeg",
+    "settings": "f/14 · 20s · ISO 200 · 14mm"
+  },
+  {
+    "img": "/images/showcase/travel-3.webp",
+    "title": "Đường chân trời Manhattan lúc bình minh",
+    "tags": [
+      "Du lịch",
+      "Phong cảnh"
+    ],
+    "why": "Toàn cảnh Manhattan lúc bình minh, phơi lâu làm mặt sông như lụa — ảnh du lịch biểu tượng.",
+    "author": "Giuseppe Milo",
+    "source": "https://commons.wikimedia.org/wiki/File:Manhattan_Skyline_New_York_Cityscape_Photography_(238686125).jpeg",
+    "settings": "f/9 · 30s · ISO 200 · 10mm"
+  },
+  {
+    "img": "/images/showcase/golden-2.webp",
+    "title": "Hoàng hôn biển phơi sáng cực dài",
+    "tags": [
+      "Giờ vàng",
+      "Ánh sáng",
+      "Phơi sáng lâu"
+    ],
+    "why": "Phơi sáng rất lâu làm biển phẳng như gương phản chiếu trời hoàng hôn — filter ND gặp giờ vàng.",
+    "author": "Fabrizio Lunardi",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorful_Sunset_(178826211).jpeg",
+    "settings": "f/11 · 433s · ISO 64 · 24mm"
+  },
+  {
+    "img": "/images/showcase/golden-3.webp",
+    "title": "Kênh Nyhavn, Copenhagen lúc hoàng hôn",
+    "tags": [
+      "Giờ vàng",
+      "Ánh sáng",
+      "Du lịch"
+    ],
+    "why": "Nắng hoàng hôn ấm làm rực dãy nhà nhiều màu bên kênh Nyhavn — giờ vàng nâng nhiệt độ màu cả khung.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Nyhavn_--_2017_--_1447.jpg",
+    "settings": "f/11 · 1/25s · ISO 100 · 15mm"
+  },
+  {
+    "img": "/images/showcase/night-2.webp",
+    "title": "Dải Ngân hà trên vịnh",
+    "tags": [
+      "Đêm/Thiên văn",
+      "Phơi sáng lâu"
+    ],
+    "why": "Dải Ngân hà trên vịnh, phơi 30 giây thu ánh sáng yếu của thiên hà — ảnh thiên văn cơ bản.",
+    "author": "W.carter",
+    "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_Brofjorden_as_seen_from_Sandvik_3.jpg",
+    "settings": "f/3.5 · 30s · ISO 1600 · 9mm"
+  },
+  {
+    "img": "/images/showcase/night-3.webp",
+    "title": "Cực quang trên dãy núi tuyết",
+    "tags": [
+      "Đêm/Thiên văn",
+      "Phơi sáng lâu"
+    ],
+    "why": "Cực quang xanh uốn trên núi tuyết phản chiếu mặt vịnh — phơi sáng lâu ghi màu cực quang.",
+    "author": "Ximonic (Simo Räsänen)",
+    "source": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_above_Storfjorden_and_the_Lyngen_Alps_in_moonlight,_2012_March.jpg",
+    "settings": "f/3.5 · 15s · ISO 640 · 16mm"
+  },
+  {
+    "img": "/images/showcase/sports-2.webp",
+    "title": "Tay đua motocross vào cua",
+    "tags": [
+      "Thể thao",
+      "Đóng băng"
+    ],
+    "why": "Tay đua motocross lướt qua, tốc độ 1/1250s đóng băng chuyển động, tele tách nền — chụp thể thao.",
+    "author": "Michael Janik",
+    "source": "https://commons.wikimedia.org/wiki/File:Hawkstone_Park_International_Motocross_2017_(197199685).jpeg",
+    "settings": "f/2.8 · 1/1250s · ISO 800 · 200mm"
+  },
+  {
+    "img": "/images/showcase/sports-3.webp",
+    "title": "Hai tay đua motocross",
+    "tags": [
+      "Thể thao",
+      "Đóng băng"
+    ],
+    "why": "Hai tay đua vào cua, 1/250s đóng băng, f/8 giữ cả hai nét — khoảnh khắc hành động.",
+    "author": "Tom Reynolds",
+    "source": "https://commons.wikimedia.org/wiki/File:Motocross_Nationals,_Wonthaggi_(8709234109).jpg",
+    "settings": "f/8 · 1/250s · ISO 500 · 112mm"
+  },
+  {
+    "img": "/images/showcase/color-2.webp",
+    "title": "Khinh khí cầu nhiều màu",
+    "tags": [
+      "Màu sắc"
+    ],
+    "why": "Khinh khí cầu nhiều màu rực trên nền trời xanh — bài học về màu sắc bão hòa và chủ thể sạch.",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Montgolfiade_(an_den_Aaseewiesen)_--_2019_--_9703.jpg",
+    "settings": "f/8 · 1/320s · ISO 200 · 105mm"
+  },
+  {
+    "img": "/images/showcase/color-3.webp",
+    "title": "Bột màu lễ hội Holi",
+    "tags": [
+      "Màu sắc"
+    ],
+    "why": "Ba bát bột màu Holi tương phản mạnh trên nền tối — minh họa màu bổ trợ và tương phản.",
+    "author": "Shubhanshri01",
+    "source": "https://commons.wikimedia.org/wiki/File:HOLI_FESTIVAL_img01.jpg",
+    "settings": "f/1.7 · 1/50s · ISO 1417 · 5mm"
+  }
+]

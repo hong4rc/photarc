@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-label="Tam giác phơi sáng: khẩu độ, tốc độ màn trập và ISO">
+  <rect x="2" y="2" width="716" height="556" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="360" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1e293b">Tam giác phơi sáng</text>
+  <text x="360" y="72" text-anchor="middle" font-size="15" fill="#64748b">Ba yếu tố cùng quyết định độ sáng của bức ảnh</text>
+
+  <!-- triangle -->
+  <polygon points="360,120 620,470 100,470" fill="none" stroke="#3c6e9e" stroke-width="3"/>
+
+  <!-- center -->
+  <text x="360" y="350" text-anchor="middle" font-size="20" font-weight="700" fill="#3c6e9e">PHƠI SÁNG</text>
+  <text x="360" y="376" text-anchor="middle" font-size="13" fill="#64748b">đủ sáng / quá sáng / quá tối</text>
+
+  <!-- Aperture (top) -->
+  <circle cx="360" cy="120" r="30" fill="#e0883b"/>
+  <circle cx="360" cy="120" r="13" fill="#f8fafc"/>
+  <text x="360" y="92" text-anchor="middle" font-size="17" font-weight="700" fill="#b45309">Khẩu độ</text>
+  <text x="360" y="172" text-anchor="middle" font-size="12.5" fill="#475569">→ độ sâu trường ảnh</text>
+  <text x="360" y="190" text-anchor="middle" font-size="12.5" fill="#475569">(xóa phông / nét sâu)</text>
+
+  <!-- Shutter (bottom right) -->
+  <g>
+    <rect x="590" y="478" width="60" height="40" rx="6" fill="#4a9d6a"/>
+    <text x="620" y="503" text-anchor="middle" font-size="13" font-weight="700" fill="#f8fafc">1/250</text>
+  </g>
+  <text x="620" y="462" text-anchor="middle" font-size="17" font-weight="700" fill="#2f7a4f">Tốc độ màn trập</text>
+  <text x="620" y="538" text-anchor="middle" font-size="12.5" fill="#475569">→ đóng băng / làm nhòe</text>
+
+  <!-- ISO (bottom left) -->
+  <g>
+    <rect x="70" y="478" width="60" height="40" rx="6" fill="#9b5de5"/>
+    <text x="100" y="503" text-anchor="middle" font-size="13" font-weight="700" fill="#f8fafc">ISO</text>
+  </g>
+  <text x="100" y="462" text-anchor="middle" font-size="17" font-weight="700" fill="#7b3fc4">ISO</text>
+  <text x="100" y="538" text-anchor="middle" font-size="12.5" fill="#475569">→ độ nhạy / nhiễu</text>
+
+  <!-- stop note -->
+  <text x="360" y="520" text-anchor="middle" font-size="12.5" fill="#94a3b8">Đổi 1 "stop" ở bất kỳ cạnh nào = gấp đôi hoặc giảm một nửa ánh sáng</text>
+</svg>

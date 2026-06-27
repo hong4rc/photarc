@@ -1,0 +1,65 @@
+/* Photarc theme overrides + shared styles for interactive components.
+   Brand palette tuned to the curriculum's accent blue. */
+:root {
+  --vp-c-brand-1: #3c6e9e;
+  --vp-c-brand-2: #345f89;
+  --vp-c-brand-3: #2c5174;
+}
+
+/* --- Progress tracker (foot of each lesson) --- */
+.pa-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin: 1.5rem 0 0;
+  padding: 0.7rem 1rem;
+  border: 1px dashed var(--vp-c-divider);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  background: var(--vp-c-bg-soft);
+}
+.pa-progress label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.pa-progress input {
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--vp-c-brand-1);
+  cursor: pointer;
+}
+.pa-progress-count {
+  color: var(--vp-c-text-2);
+  font-weight: 400;
+}
+
+/* --- Self-check --- */
+.pa-selfcheck {
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+.pa-selfcheck-title {
+  margin: 0 0 0.6rem;
+  font-weight: 700;
+}
+.pa-selfcheck details {
+  border-top: 1px solid var(--vp-c-divider);
+  padding: 0.55rem 0;
+}
+.pa-selfcheck details:last-child { padding-bottom: 0; }
+.pa-selfcheck summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+.pa-selfcheck-a {
+  margin-top: 0.5rem;
+  color: var(--vp-c-text-2);
+}

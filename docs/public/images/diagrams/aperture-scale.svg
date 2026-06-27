@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-label="Dãy trị số f và kích thước lỗ khẩu tương ứng">
+  <rect x="2" y="2" width="756" height="296" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="380" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">Trị số f &amp; độ mở khẩu</text>
+  <text x="380" y="66" text-anchor="middle" font-size="13" fill="#64748b">Số f càng NHỎ → lỗ mở càng TO → càng nhiều sáng</text>
+
+  <!-- iris circles -->
+  <g>
+    <circle cx="90"  cy="150" r="44" fill="#1e293b"/><circle cx="90"  cy="150" r="40" fill="#e0883b"/>
+    <circle cx="220" cy="150" r="44" fill="#1e293b"/><circle cx="220" cy="150" r="30" fill="#e0883b"/>
+    <circle cx="350" cy="150" r="44" fill="#1e293b"/><circle cx="350" cy="150" r="22" fill="#e0883b"/>
+    <circle cx="480" cy="150" r="44" fill="#1e293b"/><circle cx="480" cy="150" r="14" fill="#e0883b"/>
+    <circle cx="610" cy="150" r="44" fill="#1e293b"/><circle cx="610" cy="150" r="8"  fill="#e0883b"/>
+    <circle cx="710" cy="150" r="30" fill="#1e293b"/><circle cx="710" cy="150" r="4"  fill="#e0883b"/>
+  </g>
+
+  <g font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">
+    <text x="90"  y="222">f/2</text>
+    <text x="220" y="222">f/2.8</text>
+    <text x="350" y="222">f/4</text>
+    <text x="480" y="222">f/5.6</text>
+    <text x="610" y="222">f/8</text>
+    <text x="710" y="222">f/16</text>
+  </g>
+
+  <!-- arrows -->
+  <text x="90" y="252" text-anchor="middle" font-size="12" fill="#b45309">nhiều sáng • xóa phông</text>
+  <text x="660" y="252" text-anchor="middle" font-size="12" fill="#2f7a4f">ít sáng • nét sâu</text>
+  <line x1="60" y1="272" x2="700" y2="272" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="380" y="290" text-anchor="middle" font-size="11" fill="#94a3b8">Mỗi bước trong dãy đầy đủ = 1 stop (gấp đôi/giảm nửa ánh sáng)</text>
+</svg>

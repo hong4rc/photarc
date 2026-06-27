@@ -1,0 +1,15 @@
+{
+  "name": "photarc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Photarc — a free, self-paced photography curriculum that takes you from zero to advanced hobbyist.",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}

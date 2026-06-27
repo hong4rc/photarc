@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-label="Tiêu cự quyết định góc nhìn: góc rộng, chuẩn và tele">
+  <rect x="2" y="2" width="716" height="376" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="360" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">Tiêu cự &amp; góc nhìn</text>
+
+  <!-- camera apex -->
+  <rect x="70" y="180" width="40" height="30" rx="5" fill="#1e293b"/>
+  <text x="90" y="232" text-anchor="middle" font-size="12" fill="#475569">máy ảnh</text>
+
+  <!-- wide cone -->
+  <polygon points="110,195 660,70 660,320" fill="#3c6e9e" opacity="0.12"/>
+  <line x1="110" y1="195" x2="660" y2="70" stroke="#3c6e9e" stroke-width="2"/>
+  <line x1="110" y1="195" x2="660" y2="320" stroke="#3c6e9e" stroke-width="2"/>
+  <text x="500" y="100" font-size="14" font-weight="700" fill="#3c6e9e">Góc rộng (24mm)</text>
+  <text x="500" y="118" font-size="11.5" fill="#64748b">thu nhiều cảnh, nhấn chiều sâu</text>
+
+  <!-- normal cone -->
+  <polygon points="110,195 660,140 660,250" fill="#e0883b" opacity="0.16"/>
+  <line x1="110" y1="195" x2="660" y2="140" stroke="#e0883b" stroke-width="2"/>
+  <line x1="110" y1="195" x2="660" y2="250" stroke="#e0883b" stroke-width="2"/>
+  <text x="500" y="180" font-size="14" font-weight="700" fill="#b45309">Chuẩn (50mm)</text>
+  <text x="500" y="198" font-size="11.5" fill="#64748b">gần với mắt người</text>
+
+  <!-- tele cone -->
+  <polygon points="110,195 660,180 660,210" fill="#4a9d6a" opacity="0.3"/>
+  <line x1="110" y1="195" x2="660" y2="180" stroke="#2f7a4f" stroke-width="2"/>
+  <line x1="110" y1="195" x2="660" y2="210" stroke="#2f7a4f" stroke-width="2"/>
+  <text x="500" y="300" font-size="14" font-weight="700" fill="#2f7a4f">Tele (200mm)</text>
+  <text x="500" y="318" font-size="11.5" fill="#64748b">góc hẹp, kéo xa lại gần, nén cảnh</text>
+
+  <text x="360" y="362" text-anchor="middle" font-size="12" fill="#94a3b8">Tiêu cự dài hơn = góc nhìn hẹp hơn = chủ thể trông lớn hơn.</text>
+</svg>

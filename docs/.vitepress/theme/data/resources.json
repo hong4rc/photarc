@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Cambridge in Colour",
+    "cat": "Hướng dẫn",
+    "desc": "Hướng dẫn miễn phí, chuyên sâu về máy ảnh, ống kính, phơi sáng và xử lý ảnh — kèm công cụ trực quan.",
+    "url": "https://www.cambridgeincolour.com/tutorials.htm"
+  },
+  {
+    "title": "Photography Life",
+    "cat": "Hướng dẫn",
+    "desc": "Bài viết và hướng dẫn chất lượng cao cho mọi trình độ, viết dễ hiểu.",
+    "url": "https://photographylife.com/"
+  },
+  {
+    "title": "Digital Photography School",
+    "cat": "Hướng dẫn",
+    "desc": "Kho mẹo và hướng dẫn khổng lồ, cập nhật đều cho người mới và trung cấp.",
+    "url": "https://digital-photography-school.com/"
+  },
+  {
+    "title": "Strobist — Lighting 101",
+    "cat": "Ánh sáng",
+    "desc": "Học ánh sáng và đèn flash từ con số 0, giáo trình kinh điển miễn phí.",
+    "url": "https://strobist.blogspot.com/"
+  },
+  {
+    "title": "DOF Simulator",
+    "cat": "Công cụ",
+    "desc": "Mô phỏng độ sâu trường ảnh và xóa phông theo đúng máy/ống kính thật — kéo thử để cảm nhận.",
+    "url": "https://dofsimulator.net/en/"
+  },
+  {
+    "title": "PhotoPills",
+    "cat": "Công cụ",
+    "desc": "Lập kế hoạch chụp: vị trí mặt trời, ngân hà, giờ vàng/giờ xanh theo ngày và địa điểm.",
+    "url": "https://www.photopills.com/"
+  },
+  {
+    "title": "r/photoclass (Reddit)",
+    "cat": "Khóa học",
+    "desc": "Khóa nhiếp ảnh miễn phí theo từng bài, có bài tập và cộng đồng góp ý.",
+    "url": "https://www.reddit.com/r/photoclass/"
+  },
+  {
+    "title": "Khóa video nền tảng (Visual Education)",
+    "cat": "Khóa học",
+    "desc": "Khóa video miễn phí dạy nền tảng nhiếp ảnh một cách bài bản.",
+    "url": "https://visualeducation.com/free-photography-course/"
+  }
+]

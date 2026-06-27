@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-label="Thang nhiệt độ màu Kelvin từ ấm vàng tới lạnh xanh">
+  <rect x="2" y="2" width="756" height="296" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="380" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">Nhiệt độ màu (Kelvin)</text>
+
+  <defs>
+    <linearGradient id="kelvin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="35%" stop-color="#ffe2b0"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#7fb2ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="60" y="80" width="640" height="70" rx="10" fill="url(#kelvin)" stroke="#cbd5e1"/>
+
+  <g font-size="13" fill="#1e293b" text-anchor="middle" font-weight="700">
+    <text x="110" y="180">2000K</text>
+    <text x="250" y="180">3200K</text>
+    <text x="400" y="180">5500K</text>
+    <text x="560" y="180">7000K</text>
+    <text x="680" y="180">10000K</text>
+  </g>
+  <g font-size="12" fill="#64748b" text-anchor="middle">
+    <text x="110" y="206">nến / hoàng hôn</text>
+    <text x="250" y="206">đèn dây tóc</text>
+    <text x="400" y="206">nắng trưa</text>
+    <text x="560" y="206">trời nhiều mây</text>
+    <text x="680" y="206">bóng râm</text>
+  </g>
+
+  <text x="160" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#b45309">← ẤM (vàng/cam)</text>
+  <text x="600" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#2563eb">LẠNH (xanh) →</text>
+  <text x="380" y="282" text-anchor="middle" font-size="12" fill="#94a3b8">Cân bằng trắng "trung hòa" ánh sáng để màu trắng trông đúng là trắng.</text>
+</svg>

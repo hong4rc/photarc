@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-label="Tốc độ màn trập nhanh đóng băng, chậm làm nhòe chuyển động">
+  <rect x="2" y="2" width="716" height="356" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="360" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">Tốc độ màn trập &amp; chuyển động</text>
+
+  <!-- fast: freeze -->
+  <text x="190" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#2f7a4f">Nhanh — 1/1000s</text>
+  <rect x="40" y="92" width="300" height="150" rx="10" fill="#eef2f7" stroke="#cbd5e1"/>
+  <circle cx="190" cy="167" r="26" fill="#4a9d6a"/>
+  <text x="190" y="265" text-anchor="middle" font-size="13" fill="#475569">Đóng băng chuyển động</text>
+  <text x="190" y="284" text-anchor="middle" font-size="12" fill="#64748b">giọt nước, thể thao, chim bay</text>
+
+  <!-- slow: blur -->
+  <text x="530" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#b45309">Chậm — 1/15s</text>
+  <rect x="380" y="92" width="300" height="150" rx="10" fill="#eef2f7" stroke="#cbd5e1"/>
+  <g fill="#e0883b">
+    <circle cx="470" cy="167" r="22" opacity="0.25"/>
+    <circle cx="500" cy="167" r="23" opacity="0.4"/>
+    <circle cx="530" cy="167" r="24" opacity="0.6"/>
+    <circle cx="560" cy="167" r="25" opacity="0.85"/>
+  </g>
+  <text x="530" y="265" text-anchor="middle" font-size="13" fill="#475569">Làm nhòe chuyển động</text>
+  <text x="530" y="284" text-anchor="middle" font-size="12" fill="#64748b">nước mượt, vệt đèn, lia máy</text>
+
+  <text x="360" y="324" text-anchor="middle" font-size="12" fill="#94a3b8">Tốc độ chậm cũng dễ bị rung tay — hãy dùng chân máy.</text>
+</svg>
