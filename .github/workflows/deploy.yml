@@ -31,8 +31,6 @@ jobs:
           # For a custom domain / user site at the root, set DOCS_BASE: "/".
           DOCS_BASE: "/photarc/"
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs/.vitepress/dist
