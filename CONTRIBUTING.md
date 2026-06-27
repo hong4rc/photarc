@@ -140,3 +140,5 @@ Use consistently across the curriculum. On first mention, write **Vietnamese (En
 - Build with Bun: `bun run build` must be green (no dead links) before anything is considered done.
 - Every sidebar link in `docs/.vitepress/config.mjs` must point to a real file.
 - **Code comments are in English** (config, Vue components, scripts, workflows). Only reader-facing content and on-screen strings are Vietnamese — comments are for developers.
+- **Commit messages** follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `chore:`, `ci:`…) — imperative, lowercase subject, no trailing period. **No `Co-Authored-By:` trailer.**
+- **Deploy**: pushing to `main` auto-publishes to GitHub Pages via `.github/workflows/deploy.yml`. Site: `https://hong4rc.github.io/photarc/` (project base `/photarc/`).
